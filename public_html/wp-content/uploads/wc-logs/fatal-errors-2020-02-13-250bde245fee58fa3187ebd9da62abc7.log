@@ -1,0 +1,369 @@
+2020-02-13T01:29:12+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:29:32+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:29:36+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:39:03+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:41:27+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:41:43+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:41:48+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:42:22+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:43:35+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:46:55+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:52:26+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:57:39+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T01:59:55+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:08+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:45+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:47+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:47+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:48+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:48+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:48+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:48+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:49+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:49+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:50+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:50+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:50+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:50+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:51+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:51+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:52+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:52+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:52+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:52+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:53+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:53+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:54+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:54+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:54+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:54+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:55+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+
+2020-02-13T02:00:55+00:00 CRITICAL Uncaught Ocean_Extra_JSMin_UnterminatedRegExpException: JSMin: Unterminated RegExp at byte 10728: /
+ in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php:262
+Stack trace:
+#0 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(150): Ocean_Extra_JSMin->action(2)
+#1 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php(84): Ocean_Extra_JSMin->min()
+#2 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/ocean-extra.php(266): Ocean_Extra_JSMin::minify('function ShowSe...')
+#3 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(288): Ocean_Extra->custom_js('function ShowSe...')
+#4 /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-includes/class-wp-hook.php(312): WP_Hook->apply_filters(NULL, Array) in /home/u528036666/domains/unhabitatyemen.net/public_html/lebanonportal/wp-content/plugins/ocean-extra/includes/jsmin.php on line 262
+

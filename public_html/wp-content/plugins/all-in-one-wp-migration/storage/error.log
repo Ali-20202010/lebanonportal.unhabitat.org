@@ -1,0 +1,6 @@
+May 29 2020 22:06:27
+{"Number":8,"Message":"mysqli_query(): send of 40 bytes failed with errno=104 Connection reset by peer","File":"\/home\/u528036666\/domains\/lebanonportal.unhabitat.org\/public_html\/wp-includes\/wp-db.php","Line":2030}
+
+May 29 2020 22:06:28
+{"Number":2,"Message":"Error while sending QUERY packet. PID=1057412","File":"\/home\/u528036666\/domains\/lebanonportal.unhabitat.org\/public_html\/wp-includes\/wp-db.php","Line":2030}
+
